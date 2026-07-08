@@ -1,10 +1,34 @@
 {
-  "sessionStart": "2026-07-08T12:00:00.000Z",
-  "sessionEnd": "2026-07-08T12:35:00.000Z",
-  "score": 42,
-  "signals": {
-    "fileActivity": 18,
-    "aiToolHints": 3,
-    "generatedArtifactHints": 2
+  "metadata": {
+    "startTime": "2026-07-08T12:00:00.000Z",
+    "endTime": "2026-07-08T12:35:00.000Z",
+    "durationSeconds": 2100,
+    "projectDir": "/path/to/project",
+    "version": "1.0.0"
+  },
+  "tracking": {
+    "detectedTools": {
+      "tools": ["cursor"],
+      "confidence": "medium"
+    },
+    "fileActivity": {
+      "totalEvents": 18,
+      "uniqueFilesModified": 5,
+      "likelyAIGeneratedChanges": 2
+    },
+    "gitActivity": {
+      "totalCommits": 1,
+      "likelyAICommits": 0
+    },
+    "signals": {
+      "aiUsageScore": 0.42,
+      "confidence": "medium",
+      "evidence": [
+        {
+          "signal": "large_file_change",
+          "count": 2
+        }
+      ]
+    }
   }
 }

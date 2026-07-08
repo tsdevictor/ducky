@@ -22,6 +22,19 @@ Ducky is designed as a voluntary self-audit tool.
 * Reports are written locally as JSON
 * The tool is intended for personal transparency, not employee monitoring or covert surveillance
 
+
+## Recommended privacy defaults
+
+Ducky is intended for voluntary self-auditing. Before sharing a report, review the generated JSON and remove anything you do not want to disclose.
+
+Future flags planned:
+- `--no-browser`
+- `--no-shell-history`
+- `--no-clipboard`
+- `--no-env-scan`
+
+These are listed here to make the intended privacy model explicit: Ducky should help a developer understand their own workflow, not surveil someone else.
+
 ## Installation
 
 ```bash
