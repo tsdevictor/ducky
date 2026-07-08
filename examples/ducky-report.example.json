@@ -1,0 +1,10 @@
+{
+  "sessionStart": "2026-07-08T12:00:00.000Z",
+  "sessionEnd": "2026-07-08T12:35:00.000Z",
+  "score": 42,
+  "signals": {
+    "fileActivity": 18,
+    "aiToolHints": 3,
+    "generatedArtifactHints": 2
+  }
+}

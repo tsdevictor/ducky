@@ -1,14 +1,24 @@
 {
   "name": "ducky",
   "version": "1.0.0",
-  "description": "AI Usage Tracker CLI",
+  "description": "Local CLI for auditing AI coding-tool usage during development sessions",
   "type": "module",
   "bin": {
     "ducky": "src/index.js"
   },
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "check": "node src/index.js --help"
   },
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "ai",
+    "auditing",
+    "local-first"
+  ],
+  "author": "Tristan Devictor",
+  "license": "MIT",
   "dependencies": {
     "chokidar": "^4.0.3",
     "commander": "^13.1.0"
