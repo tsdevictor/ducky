@@ -1,3 +1,6 @@
 .litmus/
 .claude/
 .github/hooks/
+node_modules/
+ducky-report.json
+
